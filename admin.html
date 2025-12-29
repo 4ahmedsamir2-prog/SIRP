@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SIRP | Admin Dashboard</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- Selection Page -->
+<div id="selection" class="selection">
+  <h2>Choose Report Type</h2>
+  <button id="sirpBtn">SIRP Incident</button>
+  <button id="wasteBtn">Waste Report</button>
+</div>
+
+<!-- Reports Page -->
+<div id="reportPage" class="hidden">
+  <header>
+    <h1>Admin Dashboard</h1>
+    <button id="logoutBtn">Logout</button>
+  </header>
+
+  <section id="reportsSection">
+    <h2>Reports History</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Time</th>
+          <th>Type</th>
+          <th>Category</th>
+          <th>Priority / Waste Type</th>
+          <th>Description / Location</th>
+        </tr>
+      </thead>
+      <tbody id="historyBody"></tbody>
+    </table>
+  </section>
+</div>
+
+<!-- Alarm Overlay -->
+<div id="alarm" class="alarm">
+  <div class="alarm-box">
+    <h2>⚠ NEW REPORT RECEIVED</h2>
+  </div>
+</div>
+
+<!-- Explosion Sound -->
+<audio id="alarmSound" src="alarm.mp3" preload="auto"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>

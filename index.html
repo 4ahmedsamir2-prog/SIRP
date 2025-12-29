@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SIRP System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginScreen" class="screen">
+  <h2>Admin Login</h2>
+  <form id="loginForm">
+    <input placeholder="Username" required>
+    <input type="password" placeholder="Password" required>
+    <button>Login</button>
+  </form>
+</div>
+
+<!-- CHOICE -->
+<div id="choiceScreen" class="screen hidden">
+  <h2>Select System</h2>
+  <button id="goSirp">🚨 SIRP</button>
+  <button id="goWaste">♻️ Waste</button>
+</div>
+
+<!-- APP -->
+<div id="app" class="hidden">
+
+<header>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<section id="sirp">
+  <h2>Incident Report</h2>
+  <form id="incidentForm">
+    <input placeholder="Student Name" required>
+    <input placeholder="Grade" required>
+    <select required>
+      <option>Bullying</option>
+      <option>Violence</option>
+    </select>
+    <textarea placeholder="Description"></textarea>
+    <select>
+      <option>Low</option>
+      <option>High</option>
+    </select>
+    <button>Send</button>
+  </form>
+</section>
+
+<section id="waste" class="hidden">
+  <h2>Waste Report</h2>
+  <form id="wasteForm">
+    <input placeholder="Location" required>
+    <input placeholder="Reported By">
+    <select>
+      <option>Garbage</option>
+      <option>Hazard</option>
+    </select>
+    <textarea placeholder="Description"></textarea>
+    <button>Send</button>
+  </form>
+</section>
+
+<section>
+  <h2>Dashboard</h2>
+  <table>
+    <thead>
+      <tr><th>#</th><th>Time</th><th>Type</th></tr>
+    </thead>
+    <tbody id="history"></tbody>
+  </table>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
